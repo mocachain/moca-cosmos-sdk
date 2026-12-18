@@ -13,7 +13,7 @@ concurrency:
 jobs:
   go-mod-tidy:
     name: Check go mod tidy
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Check out code
         uses: actions/checkout@v6
@@ -33,7 +33,7 @@ jobs:
 
   generate-mocks:
     name: Check up to date mocks
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - name: Check out code
         uses: actions/checkout@v6

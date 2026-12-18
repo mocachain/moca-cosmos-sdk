@@ -11,9 +11,9 @@ jobs:
   main:
     permissions:
       pull-requests: write # For reading the PR and posting comment
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v6
-      - uses: orijtech/consensuswarn@main
+      - uses: orijtech/consensuswarn@84343282daee37612365f5cbc5f7a606cf89716c # main (no releases)
         with:
           roots: "github.com/cosmos/cosmos-sdk/baseapp.BaseApp.PrepareProposal,github.com/cosmos/cosmos-sdk/baseapp.BaseApp.ProcessProposal,github.com/cosmos/cosmos-sdk/baseapp.BaseApp.FinalizeBlock,github.com/cosmos/cosmos-sdk/baseapp.BaseApp.Commit,github.com/cosmos/cosmos-sdk/baseapp.BaseApp.VerifyVoteExtension"
